@@ -1,0 +1,31 @@
+# ===== UI =====
+streamlit>=1.38.0
+
+# ===== Audio acquisition & processing =====
+yt-dlp>=2024.8.6          # download audio from YouTube URLs
+pydub>=0.25.1              # audio format handling/conversion
+# NOTE: pydub requires the ffmpeg binary installed on the system (not pip-installable)
+
+# ===== Transcription (local Whisper) =====
+openai-whisper>=20231117   # local Whisper model for transcription + Hindi->English translation
+torch>=2.2.0                # required by Whisper (use the CUDA build if you have a GPU)
+
+# ===== LLM orchestration (LangChain LCEL + Mistral) =====
+langchain>=0.2.16
+langchain-core>=0.2.38
+langchain-community>=0.2.16
+langchain-mistralai>=0.1.13   # free Mistral API integration
+
+# ===== RAG: embeddings + vector store =====
+langchain-huggingface>=0.0.3
+sentence-transformers>=3.0.1
+chromadb>=0.5.5
+
+# ===== Export (PDF / TXT) =====
+reportlab>=4.2.2           # PDF generation
+fpdf2>=2.7.9                # lightweight alternative PDF generator
+
+# ===== Config / utils =====
+python-dotenv>=1.0.1        # load Mistral API key from .env
+tiktoken>=0.7.0              # token counting for chunking transcripts
+numpy>=1.26.4

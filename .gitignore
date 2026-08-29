@@ -1,0 +1,108 @@
+# ==============================================
+# Security & Credentials (CRITICAL - DO NOT LEAK)
+# ==============================================
+.env
+.env.*
+!.env.example
+*.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.pem
+*.key
+*.secret
+*.cert
+*.crt
+credentials.json
+service_account*.json
+.streamlit/secrets.toml
+
+# ==============================================
+# Python & Virtual Environments
+# ==============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ==============================================
+# Vector DB & Local Storage
+# ==============================================
+vector_db/
+*.sqlite3
+*.sqlite
+*.db
+chromadb/
+
+# ==============================================
+# Audio, Video & Downloaded Media
+# ==============================================
+downloads/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.flac
+*.aac
+*.ogg
+*.webm
+*_converted.wav
+*_chunk_*.wav
+*_sv_*.wav
+
+# ==============================================
+# Binaries & Bundled Tools
+# ==============================================
+ffmpeg/
+
+# ==============================================
+# IDEs, Editors & OS Files
+# ==============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================
+# Logs & Temporary Files
+# ==============================================
+*.log
+logs/
+*.tmp
+*.temp
