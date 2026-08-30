@@ -1,7 +1,7 @@
 streamlit>=1.38.0
 
 # Audio
-yt-dlp>=2024.8.6
+yt-dlp>=2026.0.0
 pydub>=0.25.1
 
 # Whisper
